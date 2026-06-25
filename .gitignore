@@ -1,0 +1,14 @@
+# Excluded folders (kept local, not pushed)
+/Placeholder/
+/Ride X/
+
+# Build artifacts and dependencies
+node_modules/
+dist/
+
+# OS files
+.DS_Store
+**/.DS_Store
+
+# Claude session config
+.claude/
